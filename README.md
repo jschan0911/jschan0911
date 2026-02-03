@@ -27,7 +27,7 @@ I am a specialized researcher and engineer focused on the intersection of **Know
 
 ---
 
-## 🚀 Research & Publications**
+## 🚀 Research & Publications
 
 ### 🎓 Journal Papers (Selected)
 - **[1st Author] A Study on the Implementation of Spatial Operators in LPG-Based Graph Databases** *Journal of the KAGIS, 2024* [[DOI]](https://doi.org/10.11108/kagis.2024.27.4.077)
