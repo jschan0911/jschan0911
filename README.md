@@ -1,5 +1,6 @@
 # Seungchan Jeong, M.S. 👋
-**Knowledge Graph & LLM Architect | Geospatial AI Expert** *M.S. in Smart City Engineering, Seoul National University*
+**Spatial AI & Knowledge Graph Researcher | LLM Agents & Physical AI**  
+*Hyperautonomy AI Lab (HAI Lab), Seoul National University*  
 
 > **Vision:** "True intelligence mimics human cognition—balancing exact maps with relational mental graphs. I bridge this gap by architecting Knowledge Graphs that enable agents to perceive space through context and relationships, not just coordinates."
 
@@ -17,6 +18,7 @@
 <details>
 <summary><b>Journal Papers (Click to expand)</b></summary>
 
+* **[1st Author] Topological Relation Materialization for Spatial Aggregation and Geospatial Question Answering** *Spatial Statistics, 2026* [[DOI]](https://doi.org/10.1016/j.spasta.2026.101039)
 * **[1st Author] A Study on the Implementation of Spatial Operators in LPG-Based Graph Databases** *Journal of the KAGIS, 2024* [[DOI]](https://doi.org/10.11108/kagis.2024.27.4.077)
 * **[1st Author] Performance and Storage Efficiency Analysis of a Join Index-Based Precomputation Strategy** *KSGIS, 2025* [[DOI]](https://doi.org/10.7319/kogsis.2025.33.2.095)
     * Achieved **44.47× faster query performance** compared to PostGIS.
@@ -55,4 +57,5 @@
 
 ## 📫 Connect with me
 - 📧 [jschan0911@snu.ac.kr](mailto:jschan0911@snu.ac.kr)
+- 🎓 [Google Scholar](https://scholar.google.com/citations?user=tJaLxlQAAAAJ&hl=en)
 - 💼 [LinkedIn](https://www.linkedin.com/in/seungchan-jeong-spatial-graph/)
