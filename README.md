@@ -48,8 +48,9 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Intelligence** | **GraphRAG Architecture**, Knowledge Graph Modeling, **Neo4j** (GDS, APOC), LangChain |
+| **Intelligence** | **GraphRAG Architecture**, Knowledge Graph Modeling, Ontologies, Scene Graphs **Neo4j** (GDS, APOC), LangChain |
 | **Engineering** | **Java (JTS)**, **Python** (Data Science Stack), SQL, Cypher, ETL Pipeline Design |
+| **Robotics**  | **ROS 2**, **NVIDIA Isaac Sim** |
 | **Specialized** | **PostGIS**, QGIS, **Faster R-CNN** (PyTorch), **GeoChat** (VLM), LabelMe |
 | **Infrastructure** | **Docker (GPU support)**, Linux Environment, Streamlit Dashboard |
 
